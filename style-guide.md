@@ -5,4 +5,4 @@ general:
 4. use DOC-strings with [sphinx docstring format](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html)
 5. use format style [Black](https://github.com/psf/black) (max-line-length 88 characters)
 6. use relative imports within modules
-7. use consistent and meaningful variable names in methods (e.g. the classname written in lowercase)
+7. use consistent and meaningful variable names in methods (e.g. the classname written in lowercase) and avoid abbreviations (because they make it more difficult for outsider)
