@@ -1,4 +1,4 @@
-Welcome to the mutwo wiki! Here we collect informal introductions regarding the coding structure that may help any potential contributor.
+Welcome to the mutwo wiki! Here we collect informal introductions regarding the coding structure that may help any potential future contributor.
 
 1. for general hints regarding the coding style see our [style guide](https://github.com/mutwo-org/mutwo/wiki/style-guide)
 2. for developing and building the documentation see [build sphinx documentation](https://github.com/mutwo-org/mutwo/wiki/build-sphinx-documentation)
