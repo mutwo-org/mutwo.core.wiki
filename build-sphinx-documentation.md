@@ -4,3 +4,4 @@
     1. simply run ``sphinx-apidoc -M -d 2 -o docs/ mutwo/``
     2. this will update the automatic api documentation
 4. for locally testing the html documentation, move to 'docs' and run ``make html``
+5. the dependencies for building the documentation can be found in ['docs/requirements.txt'](https://github.com/mutwo-org/mutwo/blob/main/docs/requirements.txt)
