@@ -7,4 +7,4 @@
 5. use format style [Black](https://github.com/psf/black) (max-line-length 88 characters)
 6. use relative imports within modules
 7. use consistent and meaningful variable names in methods (e.g. the classname written in lowercase) and avoid abbreviations (because abbreviations make it more difficult for anyone who is new to the library)
-8. write one module (several classes or functions) per file
+8. write one module (several classes or functions) per file and add all public functions and classes to a global `__all__` variable at the beginning of the file
