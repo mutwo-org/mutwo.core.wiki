@@ -8,3 +8,5 @@
 6. use relative imports within modules
 7. use consistent and meaningful variable names in methods (e.g. the classname written in lowercase) and avoid abbreviations (because abbreviations make it more difficult for anyone who is new to the library)
 8. write one module (several classes or functions) per file and add all public functions and classes to a global `__all__` variable at the beginning of the file
+9. use plural form for module names
+10. avoid plurals as variable names: better write VARIABLE_TYPE, for instance "pitch_list" or "pitch_tuple" instead of pitches
