@@ -10,3 +10,8 @@
 8. write one module (several classes or functions) per file and add all public functions and classes to a global `__all__` variable at the beginning of the file
 9. use plural form for module names
 10. avoid plurals as variable names: better write VARIABLE_TYPE, for instance "pitch_list" or "pitch_tuple" instead of pitches
+
+## git guide
+
+1. commits should be atomic (types of changes should be grouped together)
+2. please try to follow [this guide](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/) regarding commit messages
