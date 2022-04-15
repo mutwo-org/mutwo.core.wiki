@@ -6,10 +6,15 @@
 4. use DOC-strings with [sphinx docstring format](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html)
 5. use format style [Black](https://github.com/psf/black) (max-line-length 88 characters)
 6. use relative imports within modules
-7. use consistent and meaningful variable names in methods (e.g. the classname written in lowercase) and avoid abbreviations (because abbreviations make it more difficult for anyone who is new to the library)
-8. write one module (several classes or functions) per file and add all public functions and classes to a global `__all__` variable at the beginning of the file
-9. use plural form for module names
-10. avoid plurals as variable names: better write VARIABLE_TYPE, for instance "pitch_list" or "pitch_tuple" instead of pitches
+7. write one module (several classes or functions) per file and add all public functions and classes to a global `__all__` variable at the beginning of the file
+
+## naming conventions
+1. use plural form for module names
+2. avoid plurals as variable names: better write VARIABLE_TYPE, for instance "pitch_list" or "pitch_tuple" instead of pitches
+3. use consistent and meaningful variable names in methods (e.g. the classname written in lowercase)
+4. avoid abbreviations (because abbreviations make it more difficult for anyone who is new to the library)
+5. converter names should have the form `InputToOutput` e.g. `MilkToCheese` or `GrapeToWine`
+6. mutwo modules should have the form `EXTENSION_MODULE` where `EXTENSION` is the name of the mutwo extension and `MODULE` is one of the standard mutwo module names (`events` or `parameters` or `generators` or `utilities` or `converters` or `constants`: see next section `modules`), e.g. `karawaitan_parameters` for extension `mutwo.ext-karawitan`
 
 ## git guide
 
