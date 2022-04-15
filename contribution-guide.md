@@ -1,12 +1,14 @@
 ## programming style guide
 
-1. use `import module` instead of `from module import something`, follow [pep8-guidelines regarding imports](https://www.python.org/dev/peps/pep-0008/#imports) (1. Standard library imports, 2. Related third party imports, 3. Local application/library specific imports.) 
-2. consider writing a static method if a utility function is only used in one class
-3. always use [typing](https://docs.python.org/3/library/typing.html) and test via [mypy](http://mypy-lang.org/)
-4. use DOC-strings with [sphinx docstring format](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html)
-5. use format style [Black](https://github.com/psf/black) (max-line-length 88 characters)
-6. use relative imports within modules
-7. write one module (several classes or functions) per file and add all public functions and classes to a global `__all__` variable at the beginning of the file
+1. if possible: use `import module` instead of `from module import something`
+2. for mutwo modules: always use `from mutwo import ...`
+3. follow [pep8-guidelines regarding imports](https://www.python.org/dev/peps/pep-0008/#imports) (1. Standard library imports, 2. Related third party imports, 3. Local application/library specific imports.) 
+4. consider writing a static method if a utility function is only used in one class
+5. always use [typing](https://docs.python.org/3/library/typing.html) and test via [mypy](http://mypy-lang.org/)
+6. use DOC-strings with [sphinx docstring format](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html)
+7. use format style [Black](https://github.com/psf/black) (max-line-length 88 characters)
+8. use relative imports within modules
+9. write one module (several classes or functions) per file and add all public functions and classes to a global `__all__` variable at the beginning of the file
 
 ## naming conventions
 1. use plural form for module names
