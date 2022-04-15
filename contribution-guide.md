@@ -10,7 +10,7 @@
 
 ## naming conventions
 1. use plural form for module names
-2. avoid plurals as variable names: better write VARIABLE_TYPE, for instance `pitch_list` or `pitch_tuple` instead of `pitches`
+2. avoid plural form for variable names: better write VARIABLE_TYPE, for instance `pitch_list` or `pitch_tuple` instead of `pitches`
 3. use consistent and meaningful variable names in methods (e.g. the classname written in lowercase)
 4. avoid abbreviations (because abbreviations make it more difficult for anyone who is new to the library)
 5. converter names should have the form `InputToOutput` e.g. `MilkToCheese` or `GrapeToWine`
