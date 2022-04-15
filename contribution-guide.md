@@ -2,7 +2,7 @@
 
 1. if possible: use `import module` instead of `from module import something`
 2. for mutwo modules: always use `from mutwo import ...`
-3. follow [pep8-guidelines regarding imports](https://www.python.org/dev/peps/pep-0008/#imports) (1. Standard library imports, 2. Related third party imports, 3. Local application/library specific imports.) 
+3. follow [pep8-guidelines regarding import order](https://www.python.org/dev/peps/pep-0008/#imports) (1. Standard library imports, 2. Related third party imports, 3. Local application/library specific imports.) 
 4. consider writing a static method if a utility function is only used in one class
 5. always use [typing](https://docs.python.org/3/library/typing.html) and test via [mypy](http://mypy-lang.org/)
 6. use DOC-strings with [sphinx docstring format](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html)
