@@ -15,6 +15,7 @@
 4. avoid abbreviations (because abbreviations make it more difficult for anyone who is new to the library)
 5. converter names should have the form `InputToOutput` e.g. `MilkToCheese` or `GrapeToWine`
 6. mutwo modules should have the form `EXTENSION_MODULE` where `EXTENSION` is the name of the mutwo extension and `MODULE` is one of the standard mutwo module names (`events` or `parameters` or `generators` or `utilities` or `converters` or `constants`: see next section `modules`), e.g. `karawaitan_parameters` for extension `mutwo.ext-karawitan`
+7. use `VARIABLE_count` to indicate the lenght of a sequence (e.g. `pitch_count = len(pitch_list)`)
 
 ## mutwo module name convention
 - mutwo modules have standarised names for certain functionalities
