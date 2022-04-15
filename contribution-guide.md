@@ -16,6 +16,14 @@
 5. converter names should have the form `InputToOutput` e.g. `MilkToCheese` or `GrapeToWine`
 6. mutwo modules should have the form `EXTENSION_MODULE` where `EXTENSION` is the name of the mutwo extension and `MODULE` is one of the standard mutwo module names (`events` or `parameters` or `generators` or `utilities` or `converters` or `constants`: see next section `modules`), e.g. `karawaitan_parameters` for extension `mutwo.ext-karawitan`
 
+## mutwo module name convention
+- mutwo modules have standarised names for certain functionalities
+  - `converters`: convert external data to mutwo, convert mutwo data to external data, convert mutwo data to mutwo data
+  - `events`: all classes which inherit from basic mutwo building block `mutwo.core_events.abc.Event`
+  - `generators`: classes, methods, functions, constants to create data helpful for art works
+  - `parameters`: attributes for events and related classes
+  - `utilities`: utility functions, decorators, exception classes, etc.
+
 ## git guide
 
 1. commits should be atomic (types of changes should be grouped together)
