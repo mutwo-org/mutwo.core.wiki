@@ -11,10 +11,10 @@
 9. write one module (several classes or functions) per file and add all public functions and classes to a global `__all__` variable at the beginning of the file
 
 ## naming conventions
-1. use plural form for module names
-2. avoid plural form for variable names: better write VARIABLE_TYPE, for instance `pitch_list` or `pitch_tuple` instead of `pitches`
-3. use consistent and meaningful variable names in methods (e.g. the classname written in lowercase)
-4. use snake_case for methods & functions & modules & arguments & local variables, CamelCase for classes, upper SNAKE_CASE for global constants
+1. use snake_case for methods & functions & modules & arguments & local variables, CamelCase for classes, upper SNAKE_CASE for global constants
+2. use plural form for module names
+3. avoid plural form for variable names: better write VARIABLE_TYPE, for instance `pitch_list` or `pitch_tuple` instead of `pitches`
+4. use consistent and meaningful variable names in methods (e.g. the classname written in lowercase)
 5. avoid abbreviations (because abbreviations make it more difficult for anyone who is new to the library)
 6. converter names should have the form `InputToOutput` e.g. `MilkToCheese` or `GrapeToWine`
 7. mutwo modules should have the form `EXTENSION_MODULE` where `EXTENSION` is the name of the mutwo extension and `MODULE` is one of the standard mutwo module names (`events` or `parameters` or `generators` or `utilities` or `converters` or `constants`: see next section `modules`), e.g. `karawaitan_parameters` for extension `mutwo.ext-karawitan`
