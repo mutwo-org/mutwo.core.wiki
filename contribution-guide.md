@@ -11,7 +11,15 @@
 9. write one module (several classes or functions) per file and add all public functions and classes to a global `__all__` variable at the beginning of the file
 
 ## naming conventions
-1. use snake_case for methods & functions & modules & arguments & local variables, CamelCase for classes, upper SNAKE_CASE for global constants
+1. use...
+    1. snake_case for
+        - methods
+        - functions
+        - modules
+        - arguments
+        - local variables
+    2. CamelCase for classes
+    3. upper SNAKE_CASE for global constants
 2. use plural form for module names
 3. avoid plural form for variable names: better write VARIABLE_TYPE, for instance `pitch_list` or `pitch_tuple` instead of `pitches`
 4. use VARIABLE_count for length of sequence (e.g. ```pitch_count = len(pitch_list)```)
